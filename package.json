@@ -29,7 +29,7 @@
   "author": "Pavel Sukhodolski",
   "license": "MIT",
   "dependencies": {
-    "@openglobus/og": "^0.28.6",
+    "@openglobus/og": "^0.28.7",
     "react": "^19.2.0"
   },
   "devDependencies": {
